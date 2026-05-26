@@ -1,28 +1,34 @@
 import './App.css';
+import Contador from './componentes/contador';
+import LikeInstagram from './componentes/LikeInstagram';
+import MostrarOcultar from './componentes/MostrarOcultar';
+import TrocaCor from './componentes/TrocaCor';
+import CampoNome from './componentes/CampoNome';
+import EfeitosContadorEConsole from './componentes/EfeitosContadorConsole';
+import SimularCarregamento from './componentes/SimularCarregamento';
 
 function App() {
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src="Octocat.png" className="App-logo" alt="logo" />
-        <p>
-          GitHub Codespaces <span className="heart">♥️</span> React
-        </p>
-        <p className="small">
-          Edit <code>src/App.jsx</code> and save to reload.
-        </p>
-        <p>
-          <a
-            className="App-link"
-            href="https://reactjs.org"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Learn React
-          </a>
-        </p>
-      </header>
+    <body>
+      
+    
+    <div style={{ fontFamily: 'sans-serif', padding: '20px', maxWidth: '600px', margin: '0 auto' }}>
+      <h1>Minhas Atividades de React</h1>
+      
+      <h2>Exercícios de useState</h2>
+      <Contador />
+      <LikeInstagram />
+      <MostrarOcultar />
+      <TrocaCor />
+      <CampoNome />
+
+      <hr style={{ margin: '40px 0' }} />
+
+      <h2>Exercícios de useEffect</h2>
+      <EfeitosContadorEConsole/>
+      <SimularCarregamento />
     </div>
+    </body>
   );
 }
 
